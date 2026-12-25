@@ -1,0 +1,27 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { height: 100%; }
+body { display: flex; justify-content: center; font-family: -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+.app {
+  width: 100%; max-width: 420px; height: 100%;
+  display: flex; flex-direction: column;
+  padding: calc(env(safe-area-inset-top) + 16px) 16px calc(env(safe-area-inset-bottom) + 16px);
+}
+header { display: flex; justify-content: space-between; align-items: center; letter-spacing: 3px; }
+button {
+  border: 0; font: inherit; cursor: pointer; touch-action: manipulation;
+  user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent;
+}
+#themeBtn { padding: 8px 14px; border-radius: 20px; }
+.screen {
+  flex: 1; min-height: 110px; overflow: hidden; white-space: nowrap; padding: 12px 8px;
+  display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-end;
+}
+#history { min-height: 28px; font-size: 20px; opacity: .55; }
+#display { font-weight: 300; line-height: 1.2; }
+.keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.keys button { aspect-ratio: 1; border-radius: 50%; font-size: 30px; }
+
+@media (max-height: 640px) {
+  .keys { gap: 8px; }
+  .keys button { aspect-ratio: auto; height: 10vh; border-radius: 40px; font-size: 22px; }
+}
