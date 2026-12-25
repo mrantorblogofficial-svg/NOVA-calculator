@@ -1,0 +1,10 @@
+.keys button { transition: transform .12s ease, filter .12s, background .35s, color .35s; }
+.keys button:active { transform: scale(.91); filter: brightness(1.15); }
+#display span { display: inline-block; white-space: pre; }
+.zoom { animation: zoom .22s cubic-bezier(.2,.9,.3,1.2); }
+.fade { animation: fade .2s ease; }
+.pop { animation: pop .3s ease; }
+@keyframes zoom { from { transform: scale(.5); opacity: 0; } }
+@keyframes fade { from { opacity: .3; } }
+@keyframes pop { from { transform: translateY(12px) scale(.9); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
