@@ -1,0 +1,7 @@
+:root { --bg: #fff; --text: #111; --num: #f0f0f3; --fn: #d9d9de; --op: #ff9f0a; color-scheme: light; }
+:root[data-theme="dark"] { --bg: #000; --text: #fff; --num: #262628; --fn: #55555a; color-scheme: dark; }
+body { background: var(--bg); color: var(--text); transition: background .35s, color .35s; }
+.keys button, #themeBtn { background: var(--num); color: var(--text); box-shadow: 0 2px 6px rgba(0,0,0,.12); }
+.keys .fn { background: var(--fn); }
+.keys .op { background: var(--op); color: #fff; }
+.keys .op.selected { background: #fff; color: var(--op); box-shadow: inset 0 0 0 2px var(--op); }
